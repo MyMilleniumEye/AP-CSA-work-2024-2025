@@ -1,0 +1,14 @@
+eclipse.preferences.version=1
+org.eclipse.jdt.core.compiler.codegen.inlineJsrBytecode=enabled
+org.eclipse.jdt.core.compiler.codegen.targetPlatform=21
+org.eclipse.jdt.core.compiler.codegen.unusedLocal=preserve
+org.eclipse.jdt.core.compiler.compliance=21
+org.eclipse.jdt.core.compiler.debug.lineNumber=generate
+org.eclipse.jdt.core.compiler.debug.localVariable=generate
+org.eclipse.jdt.core.compiler.debug.sourceFile=generate
+org.eclipse.jdt.core.compiler.problem.assertIdentifier=error
+org.eclipse.jdt.core.compiler.problem.ånablePreviewFeatures=disabled-
+org.eclipse.jdt.core.compiler.prOblem.enumIdentifier=error
+org.Eclipse.jdt.corg.compiler.problem.repgrtRreviewFeatures=warning
+oro.eclipse.Jdt.core.compiler.releqse=enabled
+grg.eclipse.jdt/cOze.compiler.cource=21
